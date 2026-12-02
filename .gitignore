@@ -1,0 +1,21 @@
+
+# Archivos de compilacion
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Bases de datos locales
+*.db
+*.db-shm
+*.db-wal
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos temporales
+*.log
